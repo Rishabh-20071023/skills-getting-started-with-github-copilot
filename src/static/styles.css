@@ -89,14 +89,46 @@ section h3 {
 }
 
 .participants-list {
-  list-style: disc inside;
+  list-style: none;
   margin: 0;
-  padding-left: 18px;
+  padding-left: 0;
   color: #2f3b6a;
 }
 
-.participants-list li {
-  margin-bottom: 4px;
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #d7deef;
+}
+
+.participant-item:last-child {
+  border-bottom: none;
+}
+
+.participant-item.empty {
+  color: #5a668f;
+  font-style: italic;
+  padding: 0;
+  border: none;
+}
+
+.remove-participant {
+  border: none;
+  background: transparent;
+  color: #c62828;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 6px;
+  transition: color 0.2s ease;
+}
+
+.remove-participant:hover,
+.remove-participant:focus {
+  color: #8e0000;
 }
 
 .form-group {
